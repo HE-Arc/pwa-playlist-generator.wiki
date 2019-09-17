@@ -8,5 +8,6 @@
   * Service Workers : https://developers.google.com/web/fundamentals/primers/service-workers/
   * Manifest : https://developers.google.com/web/fundamentals/web-app-manifest/
   * Web Push Notification : https://developers.google.com/web/fundamentals/push-notifications/
+  * Lighthouse : https://developers.google.com/web/tools/lighthouse/
 * Recherches pour l'état de l'art : https://github.com/HE-Arc/pwa-playlist-generator/wiki/État-de-l'art
 * Lecture d'un guide pour PWA avec Vue JS, Webpack et Material Design : https://blog.sicara.com/a-progressive-web-application-with-vue-js-webpack-material-design-part-1-c243e2e6e402
