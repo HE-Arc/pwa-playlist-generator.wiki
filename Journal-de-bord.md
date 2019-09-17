@@ -3,3 +3,6 @@
 ## 17 septembre 2019
 
 * Premier rdv avec David Grunenwald : définition du projet, mise en place des premiers objectifs/échéances, création du projet sur le Github de la HE-Arc
+* Lecture du rapport d'un ancien projet P3 PWA : https://github.com/HE-Arc/progressive-web-app/blob/master/Rapport/Rapport%20de%20projet%20NextStop%20-%20Anthony%20Fleury.pdf
+* Documentation sur les PWA : https://developers.google.com/web/progressive-web-apps/
+* Recherches pour l'état de l'art
