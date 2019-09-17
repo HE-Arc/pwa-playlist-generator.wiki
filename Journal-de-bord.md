@@ -6,3 +6,4 @@
 * Lecture du rapport d'un ancien projet P3 PWA : https://github.com/HE-Arc/progressive-web-app/blob/master/Rapport/Rapport%20de%20projet%20NextStop%20-%20Anthony%20Fleury.pdf
 * Documentation sur les PWA : https://developers.google.com/web/progressive-web-apps/
 * Recherches pour l'état de l'art
+* Lecture d'un guide pour PWA avec Vue JS, Webpack et Material Design : https://blog.sicara.com/a-progressive-web-application-with-vue-js-webpack-material-design-part-1-c243e2e6e402
