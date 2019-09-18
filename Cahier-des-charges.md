@@ -12,4 +12,4 @@
 
 * Application modulaire avec ajout d'extensions possible (si utile, à définir)
 * Ajouts à un fichier existant
-* Backend ? Déploiement ?
+* Backend ? Déploiement ? (échantillons)
