@@ -1,17 +1,23 @@
-# Objectifs principaux
+# Description
 
-* Parcours récursif d'un dossier afin d'en extraire les informations
-* Mise en place d'un player pour lire les fichiers audio (un seul pour tous les sons)
-* Configuration possible par l'utilisateur (email-user, titre h1, p de présentation, image(s), police, email, réseaux sociaux, share, etc)
-* Génération de fichier HTML (avec assets css, js, etc)
-* Noms de dossiers/fichiers "par défaut"
-* PWA (permettre de sélectionner qq sons disponibles offline)
-* Design : rigoureux dans le nommage ; commencer par la structure (Material Design ?)
+Ce projet a pour but de développer une Progressive Web App (PWA) permettant à l'utilisateur de générer une page HTML statique affichant les musiques d'un dossier local (de manière récursive) et offrant la possibilité d'écouter les sons grâce à un player audio. L'utilisateur a la possibilité de configurer la génération de sa page, en choisissant un titre, une police d'écriture, une image de background, des liens vers ses réseaux sociaux, etc. Il est ensuite possible de partager cette page en l'hébergeant sur un serveur.
 
-# Objectifs secondaires
+## Objectifs principaux
 
+* Parcours récursif d'un dossier afin d'en extraire les informations (noms des dossiers/fichiers, sons avec filtre d'extension)
+* Mise en place d'un player HTML5 pour lire les fichiers audio ; mp3 pour commencer (un seul pour tous les sons)
+* Formulaire de configuration pour la génération de la page (titre, paragraphe de présentation, image(s), police d'écriture, email, liens réseaux sociaux, partage, etc)
+* Génération du fichier HTML (avec assets images, css, js, etc)
+* Intégration des normes pour en faire une PWA
+* Offrir la possibilité de sauvegarder des sons afin de les écouter sans connexion (limite en taille)
+* Envoie possible du fichier généré par email
+* Design de l'application (à définir, probablement Design Material de Google)
+
+## Objectifs secondaires
+
+* Offrir une variété de thèmes différents à choix pour la génération du fichier HTML
+* Option sans thème afin de créer son propre thème (par exemple pour héberger la page sur un site existant et conserver le design de ce site)
 * Possibilité de lire tout type de fichier audio
-* Récupération tag id3 (ou ajouter fichier bitmap dans le dossier)
-* Application modulaire avec ajout d'extensions possible (si utile, à définir)
-* Déploiement : une fois le site static généré (c.f. Netlify, Github pages)
-* Son propre nom de domaine (.tk)
+* Récupération des illustrations (tag id3, fichier bitmap dans le dossier)
+* Déploiement une fois le site static généré (c.f. Netlify, Github pages)
+* Héberger sur son propre nom de domaine (c.f. .tk)
