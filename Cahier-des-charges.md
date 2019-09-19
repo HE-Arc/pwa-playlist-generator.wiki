@@ -7,9 +7,9 @@ Ce projet a pour but de développer une Progressive Web App (PWA) permettant à 
 * Parcours récursif d'un dossier afin d'en extraire les informations (noms des dossiers/fichiers, sons avec filtre d'extension)
 * Mise en place d'un player HTML5 pour lire les fichiers audio ; mp3 pour commencer (un seul pour tous les sons)
 * Formulaire de configuration pour la génération de la page (titre, paragraphe de présentation, image(s), police d'écriture, email, liens réseaux sociaux, partage, etc)
-* Génération du fichier HTML (avec assets images, css, js, etc)
+* Génération du fichier HTML (avec assets ; images, css, js, etc)
 * Intégration des normes pour en faire une PWA
-* Offrir la possibilité de sauvegarder des sons afin de les écouter sans connexion (limite en taille)
+* Offrir la possibilité de sauvegarder des sons afin de les écouter sans connexion (limité en taille)
 * Envoie possible du fichier généré par email
 * Design de l'application (à définir, probablement Design Material de Google)
 
