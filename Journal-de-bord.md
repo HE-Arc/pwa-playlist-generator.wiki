@@ -1,5 +1,10 @@
 # Suivi du projet
 
+## 19 septembre 2019
+
+* RDV avec M. Grunenwald pour faire le point sur le cahier des charges
+* Cahier des charges et liste des tâches (à valider)
+
 ## 17 septembre 2019
 
 * Premier rdv avec David Grunenwald : définition du projet, mise en place des premiers objectifs/échéances, création du projet sur le Github de la HE-Arc
