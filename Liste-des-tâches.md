@@ -9,5 +9,5 @@
 - [ ] Définir si l'utilisateur (de la PWA) choisit les sons pouvant s'écouter sans connexion ou si ce choix est laissé à l'utilisateur final (qui visualise le site généré)
 - [ ] Implémentation de la fonctionnalité d'écoute hors-ligne
 - [ ] Définir la fonctionnalité d'envoi par email du site généré (automatiquement, validation après visualisation)
-- [ ] Implémentation de la fonctionnalité permettant d'envoyer le site généré à une adresse mail
+- [ ] Implémentation de la fonctionnalité permettant d'envoyer le site généré à une adresse email
 - [ ] Design de l'application
