@@ -9,11 +9,16 @@ Ce projet a pour but de développer une Progressive Web App (PWA) permettant à 
 * Formulaire de configuration pour la génération de la page (titre, paragraphe de présentation, image(s), police d'écriture, email, liens réseaux sociaux, partage, etc)
 * Génération du fichier HTML (avec assets ; images, css, js, etc)
 * Intégration des normes pour en faire une PWA
-* Offrir la possibilité de sauvegarder des sons afin de les écouter sans connexion (limité en taille)
-* Envoie possible du fichier généré par email
+
 * Design de l'application (à définir, probablement Design Material de Google)
 
 ## Objectifs secondaires
+
+* Validation du code généré (score Lighthouse, validateur HTML)
+* Offrir la possibilité de sauvegarder des sons afin de les écouter sans connexion (limité en taille)
+* Envoie possible du fichier généré par email
+
+## Objectifs optionnels
 
 * Offrir une variété de thèmes différents à choix pour la génération du fichier HTML
 * Option sans thème afin de créer son propre thème (par exemple pour héberger la page sur un site existant et conserver le design de ce site)
