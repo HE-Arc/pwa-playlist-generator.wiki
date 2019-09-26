@@ -1,6 +1,6 @@
 # Suivi du projet
 
-## 25 septembre 2019
+## 25 septembre 2019
 
 * Liste des tâches revue et améliorée
 * Création de la planification
