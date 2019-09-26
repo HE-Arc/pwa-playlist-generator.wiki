@@ -1,5 +1,11 @@
 # Suivi du projet
 
+## 25 septembre 2019
+
+* Liste des tâches revue et améliorée
+* Création de la planification
+* Recherches supplémentaires pour l'état de l'art
+
 ## 19 septembre 2019
 
 * RDV avec M. Grunenwald pour faire le point sur le cahier des charges
