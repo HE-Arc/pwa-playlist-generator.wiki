@@ -4,5 +4,5 @@
 * Semaines 6 à 9 : intégration du player avec les différentes fonctionnalités
 * Semaine 10 : intégration du formulaire de configuration
 * Semaines 11 à 13 : génération HTML de la page
-* Semaine 14 : intégrations des normes PWA
+* Semaine 14 : intégration des normes PWA
 * Semaine 15 : design de l'application
