@@ -14,13 +14,14 @@
 - [ ] Génération du fichier HTML avec les données du dossier local et du formulaire de configuration
 - [ ] Intégration des normes pour en faire une application PWA
 - [ ] Design de l'application
+- [ ] Testing de l'application sur différents OS et navigateurs (outil disponible ?)
+- [ ] Écoute continue sur mobile, même si l'appareil est en veille, changement d'application, etc
 
 # Objectifs secondaires
 
-- [ ] Implémentation du score Lighthouse
-- [ ] Implémentation d'un validateur HTML
-- [ ] Définir si l'utilisateur (de la PWA) choisit les sons pouvant s'écouter sans connexion ou si ce choix est laissé à l'utilisateur final (qui visualise le site généré)
-- [ ] Implémentation de la fonctionnalité d'écoute hors-ligne
+- [ ] Maximisation du score Lighthouse
+- [ ] Validation du template HTML
+- [ ] Implémentation de la fonctionnalité d'écoute hors-ligne (choix de l'artiste)
 - [ ] Définir la fonctionnalité d'envoi par email du site généré (automatiquement, validation après visualisation)
 - [ ] Implémentation de la fonctionnalité permettant d'envoyer le site généré à une adresse email
 
