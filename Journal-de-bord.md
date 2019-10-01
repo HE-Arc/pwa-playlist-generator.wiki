@@ -4,7 +4,7 @@
 
 * Liste des tâches revue
 * Diagramme de Gantt
-* Implémentation fonctionnelle pour :
+* Implémentation fonctionnelle pour (branche 'base') :
   * Upload le contenu d'un dossier
   * Créer une liste des fichiers sons (liste de liens)
   * Update de la source du player audio et lecture du son associé quand un lien est cliqué
