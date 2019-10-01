@@ -1,5 +1,18 @@
 # Suivi du projet
 
+## 1er octobre 2019
+
+* Liste des tâches revue
+* Diagramme de Gantt
+* Implémentation fonctionnelle pour :
+ * Upload le contenu d'un dossier
+ * Créer une liste des fichiers sons (liste de liens)
+ * Update de la source du player audio et lecture du son associé quand un lien est cliqué
+
+## 26 septembre 2019
+
+* Début de l'implémentation (fichier HTML avec player audio, upload directory input, js)
+
 ## 25 septembre 2019
 
 * Liste des tâches revue et améliorée
