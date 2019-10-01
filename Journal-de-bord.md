@@ -3,7 +3,7 @@
 ## 1er octobre 2019
 
 * Liste des tâches revue
-* Diagramme de Gantt
+* Diagramme de Gantt (créé pour les objectifs principaux, à valider)
 * Implémentation fonctionnelle pour (branche 'base') :
   * Upload le contenu d'un dossier
   * Créer une liste des fichiers sons (liste de liens)
