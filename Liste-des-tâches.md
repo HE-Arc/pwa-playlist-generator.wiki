@@ -26,6 +26,8 @@
 
 - [ ] Maximisation du score Lighthouse
 - [ ] Validation du template HTML
+- [ ] Documentation sur les possibilités de déploiement/aides au déploiement pour l'utilisateur
+- [ ] Implémentation de la mise en déploiement/de l'aide au déploiement
 - [ ] Implémentation de la fonctionnalité d'écoute hors-ligne (choix de l'artiste)
 - [ ] Définir la fonctionnalité d'envoi par email du site généré (automatiquement, validation après visualisation)
 - [ ] Implémentation de la fonctionnalité permettant d'envoyer le site généré à une adresse email
