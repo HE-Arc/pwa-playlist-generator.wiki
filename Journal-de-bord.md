@@ -1,5 +1,10 @@
 # Suivi du projet
 
+## 7 octobre 2019
+
+* Diagramme de Gantt revu
+* Documentation sur les PWA (guide de Google)
+
 ## 1er octobre 2019
 
 * Liste des tâches revue
