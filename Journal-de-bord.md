@@ -1,9 +1,15 @@
 # Suivi du projet
 
+## 8 octobre 2019
+
+* Fin de l'implémentation du guide d'exemple
+* Avancement dans la génération du fichier HTML
+
 ## 7 octobre 2019
 
 * Diagramme de Gantt revu
 * Documentation sur les PWA (guide de Google)
+* Début de l'implémentation du guide d'exemple (https://codelabs.developers.google.com/codelabs/your-first-pwapp/#0)
 
 ## 1er octobre 2019
 
