@@ -1,5 +1,10 @@
 # Suivi du projet
 
+## 16 octobre 2019
+
+* Génération de la page avec les sons du dossier sélectionné
+* Player audio fonctionnel avec les sons de la page générée
+
 ## 8 octobre 2019
 
 * Fin de l'implémentation du guide d'exemple
