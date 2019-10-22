@@ -1,5 +1,12 @@
 # Suivi du projet
 
+## 22 octobre 2019
+
+* Implémentation des service workers et du manifest (! pour index.html, non pas pour la page générée !)
+  * Mise en cache des fichiers
+  * Fonctionnement hors-ligne de l'application
+  * Installation de l'application
+
 ## 16 octobre 2019
 
 * Génération de la page avec les sons du dossier sélectionné
