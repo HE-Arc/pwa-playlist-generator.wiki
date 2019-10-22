@@ -6,6 +6,7 @@
   * Mise en cache des fichiers
   * Fonctionnement hors-ligne de l'application
   * Installation de l'application
+* Importation du planning dans le wiki
 
 ## 16 octobre 2019
 
