@@ -7,6 +7,7 @@
   * Fonctionnement hors-ligne de l'application
   * Installation de l'application
 * Importation du planning dans le wiki
+* Recherches sur la création de fichier d'archive en JS
 
 ## 16 octobre 2019
 
