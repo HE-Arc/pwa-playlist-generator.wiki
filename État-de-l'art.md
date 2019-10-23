@@ -2,6 +2,8 @@
 
 * [Appscope (exemples de PWA)](https://appsco.pe)
 * [Music Player](https://playlist.iondrimbafilho.me)
+* [Exemple bash + fichiers mp3 libres de droit](https://github.com/mulhouse/demopagenerator)
+
 # API
 
 * [JSZip](https://stuk.github.io/jszip/)
