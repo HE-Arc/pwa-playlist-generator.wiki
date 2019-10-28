@@ -8,6 +8,7 @@
   * manifest.json
   * service-worker.js
   * icon.png
+* Mise en cache du dossier audio contenant les sons (service-worker)
 
 ## 22 octobre 2019
 
