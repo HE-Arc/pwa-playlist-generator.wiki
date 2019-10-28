@@ -1,5 +1,14 @@
 # Suivi du projet
 
+## 28 octobre 2019
+
+* Intégration de JSZip
+* Génération d'un fichier zip avec :
+  * index.html
+  * manifest.json
+  * service-worker.js
+  * icon.png
+
 ## 22 octobre 2019
 
 * Implémentation des service workers et du manifest (**pour index.html, non pas pour la page générée !**)
