@@ -3,12 +3,9 @@
 ## 28 octobre 2019
 
 * Intégration de JSZip
-* Génération d'un fichier zip avec :
-  * index.html
-  * manifest.json
-  * service-worker.js
-  * icon.png
-* Mise en cache du dossier audio contenant les sons (service-worker)
+* Génération d'un fichier zip contenant tous les fichiers et dossiers indispensables pour la PWA
+* Implémentation de la mise en cache d'un fichier son (via un lien download)
+* Solution trouvée afin de mettre en cache automatiquement certains fichiers sons spécifiques
 
 ## 22 octobre 2019
 
