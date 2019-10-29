@@ -1,5 +1,12 @@
 # Suivi du projet
 
+## 29 octobre 2019
+
+* Upload des sous-dossiers
+* Filtre pour ne garder que les fichiers audio
+* Affichage de la liste des fichiers audio avec leur webkitRelativePath
+* Réflexion sur la manière de générer la structure en arbre
+
 ## 28 octobre 2019
 
 * Intégration de JSZip
