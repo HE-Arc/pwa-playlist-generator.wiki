@@ -1,5 +1,9 @@
 # Suivi du projet
 
+## 30 octobre 2019
+
+* [Mise en ligne d'une version démo (branche master)](https://he-arc.github.io/pwa-playlist-generator/app/)
+
 ## 29 octobre 2019
 
 * Upload des sous-dossiers
