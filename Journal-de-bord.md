@@ -3,6 +3,7 @@
 ## 30 octobre 2019
 
 * [Mise en ligne d'une version démo (branche master)](https://he-arc.github.io/pwa-playlist-generator/app/)
+* Progression dans la création d'une structure en arbre des fichiers et dossiers téléchargés
 
 ## 29 octobre 2019
 
