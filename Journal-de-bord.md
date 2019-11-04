@@ -1,5 +1,9 @@
 # Suivi du projet
 
+## 4 novembre 2019
+
+* Implémentation de la création d'une structure en arbre (Map) en fonction des fichiers audio téléchargés (possibilité d'amélioration ; une issue est ouverte pour cela)
+
 ## 30 octobre 2019
 
 * [Mise en ligne d'une version démo (branche master)](https://he-arc.github.io/pwa-playlist-generator/app/)
