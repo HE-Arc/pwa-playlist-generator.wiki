@@ -1,5 +1,11 @@
 # Suivi du projet
 
+## 5 novembre 2019
+
+* Reconstruction de la structure arborescente du dossier téléchargé
+* Ajout des dossiers et fichiers téléchargés au fichier zip (application générée)
+* Création de la structure HTML affichant les fichiers audio et permettant de les écouter ainsi que de les télécharger
+
 ## 4 novembre 2019
 
 * Implémentation de la création d'une structure en arbre (Map) en fonction des fichiers audio téléchargés (possibilité d'amélioration ; une issue est ouverte pour cela)
