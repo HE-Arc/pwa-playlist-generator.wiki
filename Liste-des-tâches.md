@@ -1,9 +1,9 @@
 # Objectifs principaux
 
 - [X] Choix de la technique de parcours récursif d'un dossier local
-- [ ] Implémentation du parcours récursif (pour commencer, que les fichiers mp3/wav. Par la suite, il sera possible de lire davantage de fichiers audio et de filtrer les extensions ; tableau configurable)
+- [X] Implémentation du parcours récursif (pour commencer, que les fichiers mp3/wav. Par la suite, il sera possible de lire davantage de fichiers audio et de filtrer les extensions ; tableau configurable)
 - [ ] Stockage des données audio et des informations relatives aux fichiers son dans un object JSON
-- [ ] Intégration HTML du player audio avec écoute fonctionnelle (un seul pour tous les sons)
+- [X] Intégration HTML du player audio avec écoute fonctionnelle (un seul pour tous les sons)
 - [ ] Player : modélisation d'une liste de lecture afin de faciliter l'implémentation des actions suivantes :
 - [ ] Player : actions play/pause/rewind/last/next
 - [ ] Player : actions repeat/random
@@ -11,11 +11,11 @@
 - [ ] Définir comment stocker l'image pour la page à générer (si vide, couleur de background)
 - [ ] Définir comment proposer le choix d'une police d'écriture et comment la stocker
 - [ ] Création du formulaire de configuration de la génération de la page
-- [ ] Création du template HTML pour la génération
-- [ ] Choix de la technique de génération HTML (remplissage des trous du template)
-- [ ] Implémentation de la génération HTML
-- [ ] Implémentation des Service Workers (PWA)
-- [ ] Création du Manifest (PWA)
+- [X] Création du template HTML pour la génération
+- [X] Choix de la technique de génération HTML (remplissage des trous du template)
+- [X] Implémentation de la génération HTML
+- [X] Implémentation des Service Workers (PWA)
+- [X] Création du Manifest (PWA)
 - [ ] Testing du bon fonctionnement PWA
 - [ ] Recherche d'éventuelles aides au testing sur différents OS et navigateurs (anciennes versions)
 - [ ] Testing général de l'application
