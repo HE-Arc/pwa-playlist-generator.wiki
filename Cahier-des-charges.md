@@ -1,6 +1,6 @@
 # Description
 
-Ce projet a pour but de développer une application web permettant à l'utilisateur de générer Progressive Web App (PWA) affichant les musiques d'un dossier local (de manière récursive) et offrant la possibilité d'écouter les sons grâce à un player audio ainsi que de les télécharger afin de les écouter hors-ligne. L'utilisateur a la possibilité de configurer la génération de sa page, en choisissant un titre, une police d'écriture, une image de background, des liens vers ses réseaux sociaux, etc. Il est ensuite possible de partager cette page en l'hébergeant sur un serveur.
+Ce projet a pour but de développer une application web permettant à l'utilisateur de générer une Progressive Web App (PWA) affichant les musiques d'un dossier local (de manière récursive) et offrant la possibilité d'écouter les sons grâce à un player audio ainsi que de les télécharger afin de les écouter hors-ligne. L'utilisateur a la possibilité de configurer la génération de sa page, en choisissant un titre, une police d'écriture, une image de background, des liens vers ses réseaux sociaux, etc. Il est ensuite possible de partager cette page en l'hébergeant sur un serveur.
 
 ## Objectifs principaux
 
