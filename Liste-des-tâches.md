@@ -1,6 +1,6 @@
 # Objectifs principaux
 
-- [ ] Choix de la technique de parcours récursif d'un dossier local
+- [X] Choix de la technique de parcours récursif d'un dossier local
 - [ ] Implémentation du parcours récursif (pour commencer, que les fichiers mp3/wav. Par la suite, il sera possible de lire davantage de fichiers audio et de filtrer les extensions ; tableau configurable)
 - [ ] Stockage des données audio et des informations relatives aux fichiers son dans un object JSON
 - [ ] Intégration HTML du player audio avec écoute fonctionnelle (un seul pour tous les sons)
