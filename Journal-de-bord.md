@@ -5,6 +5,7 @@
 * Reconstruction de la structure arborescente du dossier téléchargé
 * Ajout des dossiers et fichiers téléchargés au fichier zip (application générée)
 * Création de la structure HTML affichant les fichiers audio et permettant de les écouter ainsi que de les télécharger
+* Réflexions sur la manière d'implémenter les différents contrôles du player audio (next, previous)
 
 ## 4 novembre 2019
 
