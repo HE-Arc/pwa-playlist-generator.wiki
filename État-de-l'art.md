@@ -9,6 +9,11 @@
 * [JSZip](https://stuk.github.io/jszip/)
 * [File](https://developer.mozilla.org/en-US/docs/Web/API/File)
 * [Service Worker](https://developer.mozilla.org/fr/docs/Web/API/Service_Worker_API)
+* [HTMLMediaElement](https://developer.mozilla.org/fr/docs/Web/API/HTMLMediaElement)
+
+# Audio
+
+* [Élément audio](https://developer.mozilla.org/fr/docs/Web/HTML/Element/audio)
 
 # npm
 
