@@ -1,5 +1,11 @@
 # Suivi du projet
 
+## 9 novembre 2019
+
+* Ajout d'un attribut data-id à chaque fichier audio afin de faciliter l'implémentation des différentes actions du player audio
+* Action « Next »
+* Action « Previous »
+
 ## 5 novembre 2019
 
 * Reconstruction de la structure arborescente du dossier téléchargé
