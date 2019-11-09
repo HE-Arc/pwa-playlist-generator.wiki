@@ -5,6 +5,7 @@
 * Ajout d'un attribut data-id à chaque fichier audio afin de faciliter l'implémentation des différentes actions du player audio
 * Action « Next »
 * Action « Previous »
+* Auto play fichier suivant on ended
 
 ## 5 novembre 2019
 
