@@ -6,6 +6,7 @@
 * Action « Next »
 * Action « Previous »
 * Auto play fichier suivant on ended
+* Action « Rewind »
 
 ## 5 novembre 2019
 
