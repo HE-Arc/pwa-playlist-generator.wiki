@@ -1,5 +1,9 @@
 # Suivi du projet
 
+## 11 novembre 2019
+
+* Réflexions sur l'implémentation de l'action « Random »
+
 ## 9 novembre 2019
 
 * Ajout d'un attribut data-id à chaque fichier audio afin de faciliter l'implémentation des différentes actions du player audio
