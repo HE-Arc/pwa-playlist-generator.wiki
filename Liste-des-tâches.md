@@ -2,12 +2,12 @@
 
 - [X] Choix de la technique de parcours récursif d'un dossier local
 - [X] Implémentation du parcours récursif (pour commencer, que les fichiers mp3/wav. Par la suite, il sera possible de lire davantage de fichiers audio et de filtrer les extensions ; tableau configurable)
-- [ ] Stockage des données audio et des informations relatives aux fichiers son dans un object JSON
+- [X] Stockage des données audio et des informations relatives aux fichiers son dans une Map
 - [X] Intégration HTML du player audio avec écoute fonctionnelle (un seul pour tous les sons)
 - [ ] Player : modélisation d'une liste de lecture afin de faciliter l'implémentation des actions suivantes :
-- [ ] Player : actions play/pause/rewind/last/next
-- [ ] Player : actions repeat/random
-- [ ] Player : afficher les informations du son en cours d'écoute (titre, artiste, album, temps). Ces informations sont stockées dans un object JSON
+- [X] Player : actions play/pause/rewind/last/next
+- [X] Player : actions repeat/random
+- [ ] Player : afficher les informations du son en cours d'écoute (titre, artiste, album, temps)
 - [ ] Définir comment stocker l'image pour la page à générer (si vide, couleur de background)
 - [ ] Définir comment proposer le choix d'une police d'écriture et comment la stocker
 - [ ] Création du formulaire de configuration de la génération de la page
