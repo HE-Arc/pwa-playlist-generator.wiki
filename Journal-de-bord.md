@@ -1,6 +1,6 @@
 # Suivi du projet
 
-# 12 novembre 2019
+## 12 novembre 2019
 
 * Action « Random » (à améliorer, voir issue #6)
 
