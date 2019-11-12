@@ -3,6 +3,8 @@
 ## 12 novembre 2019
 
 * Action « Random » (à améliorer, voir issue #6)
+* Balises h* pour les dossiers contenant les fichiers audio
+* Affichage du son en écoute
 
 ## 11 novembre 2019
 
