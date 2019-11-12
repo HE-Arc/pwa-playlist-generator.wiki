@@ -1,5 +1,9 @@
 # Suivi du projet
 
+# 12 novembre 2019
+
+* Action « Random » (à améliorer, voir issue #6)
+
 ## 11 novembre 2019
 
 * Réflexions sur l'implémentation de l'action « Random »
