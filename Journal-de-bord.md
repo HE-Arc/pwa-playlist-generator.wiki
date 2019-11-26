@@ -1,5 +1,23 @@
 # Suivi du projet
 
+## 26 novembre 2019
+
+* TODO
+
+## 23 novembre 2019
+
+* Réflexions sur la manière de mettre en cache/télécharger un dossier
+* Début d'implémentation
+
+## 22 novembre 2019
+
+* Mise en cache d'un fichier son
+* Téléchargement d'un fichier son
+
+## 20 novembre 2019
+
+* Ajout d'un select permettant de choisir le thème de l'application à générer (option sans thème disponible)
+
 ## 12 novembre 2019
 
 * Action « Random » (à améliorer, voir issue #6)
