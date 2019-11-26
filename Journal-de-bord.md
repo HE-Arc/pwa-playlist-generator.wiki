@@ -2,7 +2,7 @@
 
 ## 26 novembre 2019
 
-* TODO
+* Avancement dans la création des thèmes de base et de la manière de les incorporer au fichier ZIP
 
 ## 23 novembre 2019
 
