@@ -7,7 +7,7 @@
 ## 23 novembre 2019
 
 * Réflexions sur la manière de mettre en cache/télécharger un dossier
-* Début d'implémentation
+* Début d'implémentation de la mise en cache/téléchargement d'un dossier
 
 ## 22 novembre 2019
 
@@ -17,6 +17,7 @@
 ## 20 novembre 2019
 
 * Ajout d'un select permettant de choisir le thème de l'application à générer (option sans thème disponible)
+* Modification des priorités du cahier des charges (voir issue #8)
 
 ## 12 novembre 2019
 
