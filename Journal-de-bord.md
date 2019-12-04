@@ -1,5 +1,13 @@
 # Suivi du projet
 
+## 3 décembre 2019
+
+* Avancement sur le téléchargement d'un dossier (problème à résoudre avec les promesses)
+
+## 2 décembre 2019
+
+* Mise en cache (de manière récursive) d'un dossier
+
 ## 26 novembre 2019
 
 * Avancement dans la création des thèmes de base et de la manière de les incorporer au fichier ZIP
