@@ -1,5 +1,9 @@
 # Suivi du projet
 
+## 4 décembre 2019
+
+* Téléchargement (de manière récursive) d'un dossier
+
 ## 3 décembre 2019
 
 * Avancement sur le téléchargement d'un dossier (problème à résoudre avec les promesses)
