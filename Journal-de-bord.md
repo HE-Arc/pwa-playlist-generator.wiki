@@ -3,6 +3,7 @@
 ## 4 décembre 2019
 
 * Téléchargement (de manière récursive) d'un dossier
+* Réorganisation du code (app.js) et ajout de commentaires
 
 ## 3 décembre 2019
 
