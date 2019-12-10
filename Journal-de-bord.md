@@ -1,5 +1,10 @@
 # Suivi du projet
 
+## 10 décembre 2019
+
+* Download (via Fetch API) d'un fichier sur le serveur web, puis ajout de ce fichier dans un fichier zip (en construction)
+* Réorganisation des fichiers JavaScript
+
 ## 4 décembre 2019
 
 * Téléchargement (de manière récursive) d'un dossier
