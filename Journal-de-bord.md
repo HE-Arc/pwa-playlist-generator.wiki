@@ -1,5 +1,10 @@
 # Suivi du projet
 
+## 17 décembre 2019
+
+* Mise en cache fonctionnelle des fichiers audio
+* Amélioration des Service Workers
+
 ## 10 décembre 2019
 
 * Download (via Fetch API) d'un fichier sur le serveur web, puis ajout de ce fichier dans un fichier zip (en construction)
