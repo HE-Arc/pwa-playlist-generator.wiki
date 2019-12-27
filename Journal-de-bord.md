@@ -1,5 +1,9 @@
 # Suivi du projet
 
+## 27 décembre 2019
+
+* Début du rapport (disponible sur [Google Doc](https://docs.google.com/document/d/1Aqr4rAnuiudxIk1gXg2Ho69ZNh6FjUgAweRIXZEnWcg/edit#))
+
 ## 17 décembre 2019
 
 * Mise en cache fonctionnelle des fichiers audio
