@@ -1,5 +1,9 @@
 # Suivi du projet
 
+## 4 janvier 2020
+
+* Améliorations PWA : Audit PWA (tous les tests passent, sauf la redirection HTTPS, voir issue #9)
+
 ## 27 décembre 2019
 
 * Début du rapport (disponible sur [Google Doc](https://docs.google.com/document/d/1Aqr4rAnuiudxIk1gXg2Ho69ZNh6FjUgAweRIXZEnWcg/edit#))
