@@ -3,6 +3,7 @@
 ## 4 janvier 2020
 
 * Améliorations PWA : Audit PWA (tous les tests passent, sauf la redirection HTTPS, voir issue #9)
+* Améliorations PWA : Audit Performance/Accessibility/Best Practices/SEO
 
 ## 27 décembre 2019
 
