@@ -1,6 +1,6 @@
 # Suivi du projet
 
-## 4 janvier 2020
+## 6 janvier 2020
 
 * Progression du rapport
 
