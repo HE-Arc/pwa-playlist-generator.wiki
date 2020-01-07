@@ -2,6 +2,10 @@
 
 ## 4 janvier 2020
 
+* Progression du rapport
+
+## 4 janvier 2020
+
 * Améliorations PWA : ajout de champs pour le fichier manifest de l'application générée
 * Écoute continue (testée et fonctionnelle)
 
