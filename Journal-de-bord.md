@@ -1,12 +1,16 @@
 # Suivi du projet
 
+## 13 janvier 2020
+
+* Rédaction du rapport
+
 ## 10 janvier 2020
 
 * Amélioration du design d'une application générée dans le but de déployer un exemple
 
 ## 6 janvier 2020
 
-* Progression du rapport
+* Rédaction du rapport
 
 ## 4 janvier 2020
 
