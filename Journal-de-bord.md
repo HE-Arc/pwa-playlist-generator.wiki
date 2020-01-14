@@ -6,6 +6,7 @@
 * Amélioration du score Lighthouse
 * Sélection d'un thème (depuis l'application génératrice) et adaptation du template HTML ainsi que des assets css/js
 * Fonctions de template pour générer le HTML d'un fichier et d'un dossier (construction de la structure en arbre) dépendant du thème sélectionné
+* Testing général des fonctionnalités (Chromium, Firefox et Safari sur Mac ; Chromium et Firefox sur Android ; Safari sur iPhone) : problèmes de lecture des sons avec Safari sur Mac et iPhone (Unhandled Promise Rejection: NotSupportedError: The operation is not supported.)
 
 ## 13 janvier 2020
 
