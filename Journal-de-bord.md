@@ -5,6 +5,7 @@
 * Mise en ligne d'un exemple d'application générée (afin de tester plus efficacement l'application)
 * Amélioration du score Lighthouse
 * Sélection d'un thème (depuis l'application génératrice) et adaptation du template HTML ainsi que des assets css/js
+* Fonctions de template pour générer le HTML d'un fichier et d'un dossier (construction de la structure en arbre) dépendant du thème sélectionné
 
 ## 13 janvier 2020
 
