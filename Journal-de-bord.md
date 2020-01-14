@@ -4,6 +4,7 @@
 
 * Mise en ligne d'un exemple d'application générée (afin de tester plus efficacement l'application)
 * Amélioration du score Lighthouse
+* Sélection d'un thème (depuis l'application génératrice) et adaptation du template HTML ainsi que des assets css/js
 
 ## 13 janvier 2020
 
