@@ -1,5 +1,9 @@
 # Suivi du projet
 
+## 14 janvier 2020
+
+* Mise en ligne d'un exemple d'application générée (afin de tester plus efficacement l'application)
+
 ## 13 janvier 2020
 
 * Rédaction du rapport
