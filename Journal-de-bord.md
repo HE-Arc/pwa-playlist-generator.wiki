@@ -3,6 +3,7 @@
 ## 14 janvier 2020
 
 * Mise en ligne d'un exemple d'application générée (afin de tester plus efficacement l'application)
+* Amélioration du score Lighthouse
 
 ## 13 janvier 2020
 
