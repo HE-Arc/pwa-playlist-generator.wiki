@@ -1,5 +1,9 @@
 # Suivi du projet
 
+## 21 janvier 2020
+
+* Rédaction du rapport
+
 ## 20 janvier 2020
 
 * Rédaction du rapport
