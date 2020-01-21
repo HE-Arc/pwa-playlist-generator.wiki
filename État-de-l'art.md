@@ -1,7 +1,7 @@
 # Exemples de PWA
 
-* [Appscope (exemples de PWA)](https://appsco.pe)
-* [Music Player](https://playlist.iondrimbafilho.me)
+* [Appscope (liste de PWA)](https://appsco.pe)
+* [Music Player (exemple de lecteur audio PWA)](https://playlist.iondrimbafilho.me)
 
 # API
 
