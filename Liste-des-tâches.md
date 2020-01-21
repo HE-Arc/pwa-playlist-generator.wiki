@@ -4,27 +4,27 @@
 - [X] Implémentation du parcours récursif (pour commencer, que les fichiers mp3/wav. Par la suite, il sera possible de lire davantage de fichiers audio et de filtrer les extensions ; tableau configurable)
 - [X] Stockage des données audio et des informations relatives aux fichiers son dans une Map
 - [X] Intégration HTML du player audio avec écoute fonctionnelle (un seul pour tous les sons)
-- [ ] Player : modélisation d'une liste de lecture afin de faciliter l'implémentation des actions suivantes :
+- [X] Player : modélisation d'une liste de lecture afin de faciliter l'implémentation des actions suivantes :
 - [X] Player : actions play/pause/rewind/last/next
 - [X] Player : actions repeat/random
 - [ ] Player : afficher les informations du son en cours d'écoute (titre, artiste, album, temps)
 - [ ] Définir comment stocker l'image pour la page à générer (si vide, couleur de background)
 - [ ] Définir comment proposer le choix d'une police d'écriture et comment la stocker
-- [ ] Création du formulaire de configuration de la génération de la page
+- [X] Création du formulaire de configuration de la génération de la page
 - [X] Création du template HTML pour la génération
 - [X] Choix de la technique de génération HTML (remplissage des trous du template)
 - [X] Implémentation de la génération HTML
 - [X] Implémentation des Service Workers (PWA)
 - [X] Création du Manifest (PWA)
-- [ ] Testing du bon fonctionnement PWA
+- [X] Testing du bon fonctionnement PWA
 - [ ] Recherche d'éventuelles aides au testing sur différents OS et navigateurs (anciennes versions)
 - [ ] Testing général de l'application
-- [ ] Écoute continue sur mobile, même si l'appareil est en veille, changement d'application, etc
+- [X] Écoute continue sur mobile (appareil verrouillé ou application en background)
 - [ ] Design de l'application
 
 # Objectifs secondaires
 
-- [ ] Maximisation du score Lighthouse
+- [X] Maximisation du score Lighthouse
 - [ ] Validation du template HTML
 - [ ] Documentation sur les possibilités de déploiement/aides au déploiement pour l'utilisateur
 - [ ] Implémentation de la mise en déploiement/de l'aide au déploiement
