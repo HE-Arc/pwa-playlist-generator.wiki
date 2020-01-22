@@ -3,6 +3,9 @@
 ## 22 janvier 2020
 
 * Rédaction du rapport
+* Amélioration du thème Materialize Dark
+* Corrections de bugs dans le fichier common.js
+* Déploiement de trois exemples de PWA générées sur [Github Pages](https://qtipee.github.io)
 
 ## 21 janvier 2020
 
