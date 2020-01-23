@@ -1,5 +1,15 @@
 # Suivi du projet
 
+## 24 janvier 2020
+
+* Relecture et mise en forme finale du rapport
+* Délivrables
+
+## 23 janvier 2020
+
+* Rédaction du rapport
+* Regénération des trois exemples de PWA
+
 ## 22 janvier 2020
 
 * Rédaction du rapport
