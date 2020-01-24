@@ -5,4 +5,4 @@
 * [Liste des tâches](https://github.com/HE-Arc/pwa-playlist-generator/wiki/Liste-des-t%C3%A2ches)
 * [Planification](https://github.com/HE-Arc/pwa-playlist-generator/wiki/Planification)
 * [État de l'art](https://github.com/HE-Arc/pwa-playlist-generator/wiki/%C3%89tat-de-l'art)
-* ![Rapport](files/Rapport.pdf)
+* [Rapport](files/Rapport.pdf)
